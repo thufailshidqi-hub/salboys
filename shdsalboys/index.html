@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Book: Pembahasan Psikologi dalam Hadits Nabi</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            overflow: hidden;
+        }
+        header {
+            background-color: #1e4620;
+            color: #ffffff;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            z-index: 10;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+        .nav-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        label {
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+        select {
+            padding: 8px 12px;
+            font-size: 0.9rem;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            background-color: #fff;
+            cursor: pointer;
+            outline: none;
+            max-width: 320px;
+        }
+        select:focus {
+            border-color: #4caf50;
+        }
+        .iframe-container {
+            flex-grow: 1;
+            width: 100%;
+            border: none;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Psikologi Hadits</h1>
+        <div class="nav-container">
+            <label for="menu-navigation">Pilih Halaman:</label>
+            <select id="menu-navigation" onchange="navigateToPage(this.value)">
+                <option value="home.html">🏠 Beranda & Cover</option>
+                
+                <optgroup label="BAB 1: HADITS-HADITS PSIKOLOGI">
+                    <option value="bab1_a.html">A. Motivasi dan Pengendalian Niat</option>
+                    <option value="bab1_b.html">B. Konsep Resiliensi & Manajemen Stres</option>
+                    <option value="bab1_c.html">C. Kesehatan Mental: Larangan Marah</option>
+                    <option value="bab1_d.html">D. Kecerdasan Emosional Sosial</option>
+                </optgroup>
+
+                <optgroup label="BAB 2: APLIKASI PSIKOLOGI HADITS">
+                    <option value="bab2_a.html">A. Growth Mindset & Tawakal</option>
+                    <option value="bab2_b.html">B. Terapi Kebahagiaan: Bersyukur</option>
+                    <option value="bab2_c.html">C. Mengatasi Quarter Life Crisis</option>
+                    <option value="bab2_d.html">D. Refleksi Diri: Muhasabah</option>
+                </optgroup>
+
+                <optgroup label="BAB 3: PSIKOLOGI KEPRIBADIAN & KARAKTER">
+                    <option value="bab3_a.html">A. Membangun Kepribadian Mulia</option>
+                    <option value="bab3_b.html">B. Konsep Harga Diri (Self-Worth)</option>
+                    <option value="bab3_c.html">C. Psikologi Sosial: Lingkungan</option>
+                </optgroup>
+
+                <optgroup label="BAB 4: NEUROPSIKOLOGI & PERILAKU">
+                    <option value="bab4_a.html">A. Pengendalian Diri & Regulasi Impuls</option>
+                    <option value="bab4_b.html">B. Kebiasaan Kecil (Habit Formation)</option>
+                    <option value="bab4_c.html">C. Bahaya Overthinking & Prasangka</option>
+                </optgroup>
+
+                <optgroup label="INFORMASI LAIN">
+                    <option value="daftar_pustaka.html">📚 Daftar Pustaka</option>
+                    <option value="tentang_penulis.html">👤 Tentang Penulis</option>
+                </optgroup>
+            </select>
+        </div>
+    </header>
+
+    <div class="iframe-container">
+        <iframe id="content-frame" src="home.html" name="content-frame"></iframe>
+    </div>
+
+    <script>
+        function navigateToPage(url) {
+            document.getElementById('content-frame').src = url;
+        }
+    </script>
+</body>
+</html>
